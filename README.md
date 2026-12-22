@@ -1,4 +1,4 @@
-# [Julia Observer](https://juliaobserver.com) 
+# Julia Observer 
 
 A package browsing tool for:
 
