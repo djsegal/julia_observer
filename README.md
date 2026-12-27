@@ -1,5 +1,7 @@
 # Julia Observer 
 
+Julia Observer is now [JuliaPackages](https://juliapackages.com). This repository is archived; please open new issues at [julia_packages](https://github.com/djsegal/julia_packages/issues).
+
 A package browsing tool for:
 
 [![julia](https://cloud.githubusercontent.com/assets/3156114/21341070/8bdee4a4-c658-11e6-9e9d-5e3cbdca8e8b.png)](http://julialang.org/)
